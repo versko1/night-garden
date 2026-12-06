@@ -4,7 +4,7 @@ A tiny interactive field study of moths around a lamp. Move your pointer through
 
 ## Run it
 
-Open `index.html` in a modern browser. No build step or package install is needed. Google Fonts load when you have an internet connection; the page falls back to system fonts otherwise.
+On GitHub, choose **Code → Download ZIP**, extract the ZIP, and open `index.html` in your browser. The simulation runs offline from that file, without a local server, build step, or package install. If Google Fonts can’t load, the page uses system fonts.
 
 ## Controls
 
