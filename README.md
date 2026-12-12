@@ -10,7 +10,7 @@ On GitHub, choose **Code → Download ZIP**, extract the ZIP, and open `index.ht
 
 - Move the pointer over the field to nudge nearby moths.
 - Choose **Still air** (32% wind drift), **Breeze** (76%), or **Gather** (15%). Breeze also increases the moths’ orbit speed.
-- Increase **Wind drift** for faster orbits and more flutter. Increase **Lamp glow** to make the moths more visible.
+- Increase **Wind drift** for faster orbits and more flutter. Increase **Lamp glow** to make the moths more visible. Selecting a preset resets Wind drift to that preset’s value and keeps your Lamp glow setting.
 - Pause or resume the animation from the footer. If your system is set to reduce motion, the moth animation starts paused.
 
 Built with HTML, CSS, Canvas, and plain JavaScript.
