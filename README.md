@@ -1,5 +1,7 @@
 # Night Garden
 
+Project led by [Shauryalok Upadhyay](https://github.com/versko1).
+
 A tiny interactive field study of moths around a lamp. Move your pointer through the field, switch the wind preset, or adjust the moths’ movement and visibility.
 
 ## Run it
